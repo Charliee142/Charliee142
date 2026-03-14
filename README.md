@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Peter Charles Habakkuk 👋
 
-<!--
-**Charliee142/Charliee142** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🇳🇬 Nigeria · BSc Microbiology · Cybersecurity Developer  
+🎓 Applying for fully-funded Masters (DAAD · Fulbright · Commonwealth)  
+🔬 Research interest: ML-based threat detection + epidemiological security models
 
-Here are some ideas to get you started:
+### 🛠️ Current Projects
+- 🎣 **[Phishing Detection Tool](link)** — Random Forest URL classifier, 99.8% accuracy
+- 🕷️ **[Web Vulnerability Scanner](link)** — OWASP Top 10 automated scanning
+- 🔭 **[Network Scanner](link)** — Multi-threaded reconnaissance tool
+- 🛡️ **[Django Security Best Practices](link)** — Hardened production config
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Stack
+Python · Django · scikit-learn · OWASP · Scapy · Flask · pytest
+
+📫 Reach me: charlespeter142@gmail.com
