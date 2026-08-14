@@ -50,15 +50,15 @@ Dev Tools   Git · GitHub · VS Code · Linux · Windows
 
 - 🎓 3MTT Cybersecurity Fellowship and CISCO NETACADEMY
 - 📜 [Add certifications: e.g., Google Cybersecurity, ISC2 CC, TryHackMe, eJPT]
-- 🎯 [Upcoming: MSc Cybersecurity & AI/ML]
+- 🎯 Upcoming: MSc Cybersecurity & AI/ML
 
 ---
 
 ## 📫 Let's Connect
 
 - 💼 LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/petercharles142)
-- ✉️ Email: [charlespeter142@gmail.com](mailto:charlespeter142@gmail.com)
-- 🌍 Based in [Abuja, Nigeria] — open to security awareness & research collaborations
+- ✉️ Email: [your@email.com](mailto:charlespeter142@gmail.com)
+- 🌍 Based in Abuja, Nigeria — open to security awareness & research collaborations
 
 ---
 
