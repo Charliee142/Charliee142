@@ -56,8 +56,8 @@ Dev Tools   Git · GitHub · VS Code · Linux · Windows
 
 ## 📫 Let's Connect
 
-- 💼 LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/petercharles142)
-- ✉️ Email: [your@email.com](mailto:charlespeter142@gmail.com)
+- 💼 LinkedIn: https://linkedin.com/in/petercharles142
+- ✉️ Email: mailto:charlespeter142@gmail.com
 - 🌍 Based in Abuja, Nigeria — open to security awareness & research collaborations
 
 ---
